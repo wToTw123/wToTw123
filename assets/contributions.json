@@ -1,0 +1,64 @@
+{
+  "username": "wToTw123",
+  "checkedAt": "2026-12-01T00:00:00+08:00",
+  "mergedPullRequests": 8,
+  "upstreamRepositories": 5,
+  "pullRequests": [
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13938,
+      "title": "docs: fix undefined names in CSVToDocument examples",
+      "url": "https://github.com/deepset-ai/haystack/pull/13938",
+      "mergedAt": "2026-11-27T08:25:08Z"
+    },
+    {
+      "repository": "HKUDS/LightRAG",
+      "number": 4524,
+      "title": "fix(llm): handle nullable counts in TokenTracker",
+      "url": "https://github.com/HKUDS/LightRAG/pull/4524",
+      "mergedAt": "2026-11-21T14:11:00Z"
+    },
+    {
+      "repository": "HKUDS/LightRAG",
+      "number": 4523,
+      "title": "fix(query): skip duplicate rerank indices before top-k",
+      "url": "https://github.com/HKUDS/LightRAG/pull/4523",
+      "mergedAt": "2026-11-21T08:07:23Z"
+    },
+    {
+      "repository": "HKUDS/LightRAG",
+      "number": 4480,
+      "title": "fix: document streaming queries and annotate query() stream result as AsyncIterator",
+      "url": "https://github.com/HKUDS/LightRAG/pull/4480",
+      "mergedAt": "2026-11-19T16:09:19Z"
+    },
+    {
+      "repository": "HKUDS/LightRAG",
+      "number": 4352,
+      "title": "fix(chunker): handle invalid UTF-8 in optional table headers",
+      "url": "https://github.com/HKUDS/LightRAG/pull/4352",
+      "mergedAt": "2026-11-12T07:43:58Z"
+    },
+    {
+      "repository": "qdrant/fastembed",
+      "number": 795,
+      "title": "fix: reject case-insensitive duplicate cross-encoder registrations",
+      "url": "https://github.com/qdrant/fastembed/pull/795",
+      "mergedAt": "2026-10-12T13:20:30Z"
+    },
+    {
+      "repository": "redis/node-redis",
+      "number": 3494,
+      "title": "fix(client): preserve empty XPENDING consumer filters",
+      "url": "https://github.com/redis/node-redis/pull/3494",
+      "mergedAt": "2026-10-08T10:29:56Z"
+    },
+    {
+      "repository": "agno-agi/agno",
+      "number": 10800,
+      "title": "[fix] Preserve reserved characters in SQLTools credentials",
+      "url": "https://github.com/agno-agi/agno/pull/10800",
+      "mergedAt": "2026-10-06T08:46:17Z"
+    }
+  ]
+}

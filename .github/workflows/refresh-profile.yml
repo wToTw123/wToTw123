@@ -1,0 +1,51 @@
+name: Refresh profile contributions
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily at 10:23 China Standard Time (02:23 UTC).
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/**
+      - .github/workflows/refresh-profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify update logic
+        run: node --test scripts/update-profile.test.mjs
+      - name: Refresh public upstream contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-profile.mjs
+      - name: Commit updated profile
+        shell: bash
+        run: |
+          if git diff --quiet -- README.md assets/contributions.json; then
+            echo "Profile is up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/contributions.json
+          git commit -m 'chore: 自动更新主页开源贡献'
+          git push origin HEAD:main
