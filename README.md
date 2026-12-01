@@ -19,8 +19,10 @@ Currently exploring multimodal interfaces, RAG, and reliable developer tooling.
     <td width="42%" align="center">
       <a href="https://github.com/wToTw123/particle-vision">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/particle-drift-dark.svg">
-          <img src="assets/particle-drift-light.svg" width="380" alt="Three layers of blue particles drifting along curved paths at different speeds. Particle Vision source code.">
+          <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/particle-drift-dark.png">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/particle-drift-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/particle-drift-dark.gif">
+          <img src="assets/particle-drift-light.gif" width="380" height="171" alt="Particle Vision — animated particle flow">
         </picture>
       </a>
     </td>
