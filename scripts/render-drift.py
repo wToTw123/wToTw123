@@ -9,6 +9,7 @@ from bisect import bisect_left
 import math
 from pathlib import Path
 import re
+import sys
 import xml.etree.ElementTree as ET
 
 from PIL import Image, ImageDraw
@@ -90,6 +91,56 @@ def render(theme):
     print(f'{theme}: {len(frames)} frames, {destination.stat().st_size:,} bytes', flush=True)
 
 
+def render_transparent():
+    """A single transparent asset works even if GitHub overrides the OS theme."""
+    points = particles('dark')
+    palette = Image.new('P', (1, 1))
+    colors = [0, 0, 0]  # Index zero is reserved for transparency.
+    for i in range(1, 64):
+        fraction = (i - 1) / 62
+        colors.extend(round(a + (b - a) * fraction) for a, b in zip((64, 97, 124), (158, 187, 210)))
+    palette.putpalette(colors + [0] * (768 - len(colors)))
+    frames = []
+    for frame in range(round(SECONDS * 1000 / FRAME_MS)):
+        time = frame * FRAME_MS / 1000
+        image = Image.new('RGBA', (WIDTH * SCALE, HEIGHT * SCALE), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(image)
+        for particle in points:
+            phase = (time / particle['period'] + particle['phase']) % 1
+            x, y = position(particle, phase)
+            edge = min(1, max(0, x / 96), max(0, (800 - x) / 112))
+            fade = min(1, phase / .12, (1 - phase) / .12)
+            strength = particle['opacity'] * edge * fade
+            if strength <= .02:
+                continue
+            tint = min(1, strength / .68)
+            rgb = tuple(round(a + (b - a) * tint) for a, b in zip((64, 97, 124), (158, 187, 210)))
+            x, y = x * .8 * SCALE, y * .8 * SCALE
+            radius = particle['radius'] * .8 * SCALE * math.sqrt(min(1, strength * 2))
+            draw.ellipse((x - radius, y - radius, x + radius, y + radius), fill=(*rgb, round(min(1, strength * 2) * 255)))
+        image = image.resize((WIDTH, HEIGHT), Image.Resampling.LANCZOS)
+        if frame == 0:
+            image.save(ROOT / 'assets/particle-drift.png', optimize=True)
+        encoded = image.convert('RGB').quantize(palette=palette, dither=Image.Dither.NONE)
+        transparent = image.getchannel('A').point(lambda alpha: 255 if alpha < 16 else 0)
+        encoded.paste(0, mask=transparent)
+        frames.append(encoded)
+    destination = ROOT / 'assets/particle-drift.gif'
+    # Clear each frame to transparent: otherwise moving particles leave trails.
+    frames[0].save(destination, save_all=True, append_images=frames[1:], duration=FRAME_MS, loop=0, transparency=0, disposal=2, optimize=False)
+    with Image.open(destination) as gif:
+        assert gif.n_frames == len(frames) and gif.info['transparency'] == 0
+        for index in (0, 100, len(frames) - 1):
+            gif.seek(index)
+            alpha = gif.convert('RGBA').getchannel('A')
+            assert alpha.getpixel((0, 0)) == 0
+            assert sum(alpha.histogram()[1:]) < WIDTH * HEIGHT * .03
+    print(f'transparent: {len(frames)} frames, {destination.stat().st_size:,} bytes', flush=True)
+
+
 if __name__ == '__main__':
-    for appearance in ('dark', 'light'):
-        render(appearance)
+    if '--opaque' in sys.argv:
+        for appearance in ('dark', 'light'):
+            render(appearance)
+    else:
+        render_transparent()
