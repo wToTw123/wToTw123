@@ -1,9 +1,16 @@
 {
   "username": "wToTw123",
-  "checkedAt": "2026-12-01T00:00:00+08:00",
-  "mergedPullRequests": 8,
+  "checkedAt": "2026-12-03T00:00:00+08:00",
+  "mergedPullRequests": 9,
   "upstreamRepositories": 5,
   "pullRequests": [
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 14020,
+      "title": "docs: make MarkdownToDocument examples runnable",
+      "url": "https://github.com/deepset-ai/haystack/pull/14020",
+      "mergedAt": "2026-12-02T16:12:13Z"
+    },
     {
       "repository": "deepset-ai/haystack",
       "number": 13938,

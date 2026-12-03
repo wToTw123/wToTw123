@@ -7,9 +7,9 @@ Currently exploring multimodal interfaces, RAG, and reliable developer tooling.
 [Projects](#featured-project) · [Open-source contributions](#selected-open-source-contributions) · [All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AwToTw123+-user%3AwToTw123)
 
 <!-- PROFILE-STATS:START -->
-**8** merged PRs · **5** upstream repositories
+**9** merged PRs · **5** upstream repositories
 
-<sub>Public upstream contributions · Checked Dec 1, 2026 · Excludes self-owned repositories and forks.</sub>
+<sub>Public upstream contributions · Checked Dec 3, 2026 · Excludes self-owned repositories and forks.</sub>
 <!-- PROFILE-STATS:END -->
 
 ## Featured project
@@ -58,11 +58,11 @@ Focused fixes across AI frameworks and developer tools. All listed PRs have been
 <!-- RECENT-PRS:START -->
 | Project | Contribution | Merged |
 | :--- | :--- | :--- |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#14020 · docs: make MarkdownToDocument examples runnable](https://github.com/deepset-ai/haystack/pull/14020) | Dec 3, 2026 |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13938 · docs: fix undefined names in CSVToDocument examples](https://github.com/deepset-ai/haystack/pull/13938) | Nov 27, 2026 |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4524 · fix(llm): handle nullable counts in TokenTracker](https://github.com/HKUDS/LightRAG/pull/4524) | Nov 21, 2026 |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4523 · fix(query): skip duplicate rerank indices before top-k](https://github.com/HKUDS/LightRAG/pull/4523) | Nov 21, 2026 |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4480 · fix: document streaming queries and annotate query() stream result as AsyncIterator](https://github.com/HKUDS/LightRAG/pull/4480) | Nov 20, 2026 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4352 · fix(chunker): handle invalid UTF-8 in optional table headers](https://github.com/HKUDS/LightRAG/pull/4352) | Nov 12, 2026 |
 <!-- RECENT-PRS:END -->
 
 <sub>Refreshed daily with GitHub Actions · Merge dates in UTC+8.</sub>
