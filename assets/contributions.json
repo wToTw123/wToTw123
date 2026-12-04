@@ -1,9 +1,16 @@
 {
   "username": "wToTw123",
-  "checkedAt": "2026-12-03T00:00:00+08:00",
-  "mergedPullRequests": 9,
-  "upstreamRepositories": 5,
+  "checkedAt": "2026-12-04T00:00:00+08:00",
+  "mergedPullRequests": 10,
+  "upstreamRepositories": 6,
   "pullRequests": [
+    {
+      "repository": "openlit/openlit",
+      "number": 2080,
+      "title": "docs: distinguish prompt version selection from variable compilation",
+      "url": "https://github.com/openlit/openlit/pull/2080",
+      "mergedAt": "2026-12-03T15:19:17Z"
+    },
     {
       "repository": "deepset-ai/haystack",
       "number": 14020,
