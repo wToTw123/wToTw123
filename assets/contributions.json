@@ -1,9 +1,23 @@
 {
   "username": "wToTw123",
-  "checkedAt": "2026-12-04T00:00:00+08:00",
-  "mergedPullRequests": 10,
+  "checkedAt": "2026-12-05T00:00:00+08:00",
+  "mergedPullRequests": 12,
   "upstreamRepositories": 6,
   "pullRequests": [
+    {
+      "repository": "openlit/openlit",
+      "number": 2081,
+      "title": "docs: update guardrail quickstart to the current guard and pipeline api",
+      "url": "https://github.com/openlit/openlit/pull/2081",
+      "mergedAt": "2026-12-04T18:28:05Z"
+    },
+    {
+      "repository": "openlit/openlit",
+      "number": 2079,
+      "title": "docs: fix typescript initialization in mcp and vectordb quickstarts",
+      "url": "https://github.com/openlit/openlit/pull/2079",
+      "mergedAt": "2026-12-04T18:27:57Z"
+    },
     {
       "repository": "openlit/openlit",
       "number": 2080,
