@@ -1,9 +1,23 @@
 {
   "username": "wToTw123",
-  "checkedAt": "2026-12-11T00:00:00+08:00",
-  "mergedPullRequests": 12,
-  "upstreamRepositories": 6,
+  "checkedAt": "2026-12-12T00:00:00+08:00",
+  "mergedPullRequests": 14,
+  "upstreamRepositories": 7,
   "pullRequests": [
+    {
+      "repository": "adbar/courlan",
+      "number": 159,
+      "title": "feat: add blocking URL batch retrieval to UrlStore",
+      "url": "https://github.com/adbar/courlan/pull/159",
+      "mergedAt": "2026-12-10T17:45:57Z"
+    },
+    {
+      "repository": "adbar/courlan",
+      "number": 157,
+      "title": "fix: honor zero cooldown when download timestamps are equal",
+      "url": "https://github.com/adbar/courlan/pull/157",
+      "mergedAt": "2026-12-10T17:41:39Z"
+    },
     {
       "repository": "openlit/openlit",
       "number": 2081,
