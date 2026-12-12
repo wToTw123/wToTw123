@@ -1,9 +1,16 @@
 {
   "username": "wToTw123",
-  "checkedAt": "2026-12-12T00:00:00+08:00",
-  "mergedPullRequests": 14,
-  "upstreamRepositories": 7,
+  "checkedAt": "2026-12-13T00:00:00+08:00",
+  "mergedPullRequests": 15,
+  "upstreamRepositories": 8,
   "pullRequests": [
+    {
+      "repository": "sqlfluff/sqlfluff",
+      "number": 9474,
+      "title": "MySQL: parse IMPORT TABLE statements",
+      "url": "https://github.com/sqlfluff/sqlfluff/pull/9474",
+      "mergedAt": "2026-12-12T14:29:18Z"
+    },
     {
       "repository": "adbar/courlan",
       "number": 159,

@@ -7,9 +7,9 @@ Currently exploring multimodal interfaces, RAG, and reliable developer tooling.
 [Projects](#featured-project) · [Open-source contributions](#selected-open-source-contributions) · [All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AwToTw123+-user%3AwToTw123)
 
 <!-- PROFILE-STATS:START -->
-**14** merged PRs · **7** upstream repositories
+**15** merged PRs · **8** upstream repositories
 
-<sub>Public upstream contributions · Checked Dec 12, 2026 · Excludes self-owned repositories and forks.</sub>
+<sub>Public upstream contributions · Checked Dec 13, 2026 · Excludes self-owned repositories and forks.</sub>
 <!-- PROFILE-STATS:END -->
 
 ## Featured project
@@ -58,11 +58,11 @@ Focused fixes across AI frameworks and developer tools. All listed PRs have been
 <!-- RECENT-PRS:START -->
 | Project | Contribution | Merged |
 | :--- | :--- | :--- |
+| [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | [#9474 · MySQL: parse IMPORT TABLE statements](https://github.com/sqlfluff/sqlfluff/pull/9474) | Dec 12, 2026 |
 | [adbar/courlan](https://github.com/adbar/courlan) | [#159 · feat: add blocking URL batch retrieval to UrlStore](https://github.com/adbar/courlan/pull/159) | Dec 11, 2026 |
 | [adbar/courlan](https://github.com/adbar/courlan) | [#157 · fix: honor zero cooldown when download timestamps are equal](https://github.com/adbar/courlan/pull/157) | Dec 11, 2026 |
 | [openlit/openlit](https://github.com/openlit/openlit) | [#2081 · docs: update guardrail quickstart to the current guard and pipeline api](https://github.com/openlit/openlit/pull/2081) | Dec 5, 2026 |
 | [openlit/openlit](https://github.com/openlit/openlit) | [#2079 · docs: fix typescript initialization in mcp and vectordb quickstarts](https://github.com/openlit/openlit/pull/2079) | Dec 5, 2026 |
-| [openlit/openlit](https://github.com/openlit/openlit) | [#2080 · docs: distinguish prompt version selection from variable compilation](https://github.com/openlit/openlit/pull/2080) | Dec 3, 2026 |
 <!-- RECENT-PRS:END -->
 
 <sub>Refreshed daily with GitHub Actions · Merge dates in UTC+8.</sub>
